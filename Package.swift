@@ -12,7 +12,7 @@ let package = Package(
    targets: [
       .binaryTarget(
          name: "OnSceneKmp",
-         url: "https://github.com/mark43/onscene-mobile-kmp-swift/releases/download/1.11.13/OnSceneKmp-1.11.13.xcframework.zip",
-         checksum:"f60936d68d9cd547ebd21ef85198ac3f1badb9554e205cea413a2e211f171030")
+         url: "https://github.com/mark43/onscene-mobile-kmp-swift/releases/download/1.11.14/OnSceneKmp-1.11.14.xcframework.zip",
+         checksum:"a8b308f18fe24ab1e5967f21cad87594b5c784c14cbb8b25c08fb9d38ddc761d")
    ]
 )
